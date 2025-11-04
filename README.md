@@ -4,7 +4,7 @@
 
 Proyecto simple de trivia temático sobre cine chileno. Ideal para demostrar uso de HTML5, CSS, Bootstrap, JavaScript y jQuery.
 
-puede verse despleguado [aquí]()
+puede verse despleguado [aquí](https://cristiandpto23.github.io/m2-eval-portafolio/)
 
 Características
 
